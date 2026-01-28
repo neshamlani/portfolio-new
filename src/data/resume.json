@@ -1,0 +1,110 @@
+{
+  "basics": {
+    "name": "Nesh Amlani",
+    "label": "Senior Software Engineer",
+    "email": "neshamlani1970@gmail.com",
+    "phone": "7043733177",
+    "website": "",
+    "location": "(Bangalore, India)",
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "url": "https://www.linkedin.com/in/neshamlani1970"
+      },
+      { "network": "GitHub", "url": "https://github.com/neshamlani" }
+    ]
+  },
+  "summary": "Senior Web Developer with 5+ years of experience building responsive, accessible, and high-performance web applications using React and modern frontend tooling. Experienced in leading frontend teams, component-driven design, and improving product performance.",
+  "skills": [
+    "React",
+    "JavaScript (ES6+)",
+    "HTML & CSS",
+    "Tailwind CSS",
+    "AWS",
+    "Git",
+    "Node.js",
+    "NextJS",
+    "Flutter",
+    "ExpressJS",
+    "MongoDB"
+  ],
+  "experience": [
+    {
+      "company": "Aumnee",
+      "position": "Senior Software Engineer",
+      "startDate": "August - 2025",
+      "endDate": "Present",
+      "location": "Bangalore",
+      "summary": "Leading frontend development for multiple client projects, building scalable React component libraries and improving application performance and accessibility.",
+      "highlights": [
+        "Designed and developed custom internal npm packages used across multiple projects, standardizing common functionality and accelerating development velocity.",
+        "Led the frontend architecture and design of shared npm modules, ensuring scalability, versioning strategy, and ease of adoption across teams.",
+        "Mentored junior developers and established frontend best practices"
+      ]
+    },
+    {
+      "company": "Codebuddy",
+      "position": "Senior Software Engineer",
+      "startDate": "February 2025",
+      "endDate": "August 2025",
+      "location": "Pune",
+      "summary": "Developed responsive web applications, collaborated on API design, and optimized frontend delivery pipelines.",
+      "highlights": [
+        "Implemented advanced frontend performance optimization techniques, reducing application load time by approximately 30%.",
+        "Refactored legacy codebases to adopt modern architectural patterns, improving maintainability and scalability."
+      ]
+    },
+    {
+      "company": "Innodeed Private Systems",
+      "position": "Senior Software Engineer",
+      "startDate": "January 2023",
+      "endDate": "February 2025",
+      "location": "Bhilai",
+      "summary": "Spearheaded multiple cross-platform projects using React and Flutter, delivering scalable web and mobile solutions",
+      "highlights": [
+        "Led frontend development for enterprise-grade portals, dashboards, and Progressive Web Applications (PWA)",
+        "Integrated real-time chat systems and AI-driven features in financial, onboarding, and eKYC platforms.",
+        "Collaborated closely with backend and product teams to translate complex business requirements into intuitive user experiences."
+      ]
+    },
+    {
+      "company": "MuCrest Technologies Pvt Ltd",
+      "position": "Software Engineer",
+      "startDate": "April 2022",
+      "endDate": "December 2022",
+      "location": "Remote",
+      "summary": "Built modular UI components and reusable frontend libraries using ReactJS and Material UI (MUI).",
+      "highlights": [
+        "Worked closely with backend teams to support API integration and data flow using NodeJS."
+      ]
+    },
+    {
+      "company": "Ciphernutz IT Services",
+      "position": "Frontend Developer",
+      "startDate": "September 2020",
+      "endDate": "March 2022",
+      "location": "Remote",
+      "summary": "Developed responsive and mobile-first user interfaces using React, ensuring cross-browser and device compatibility",
+      "highlights": [
+        "Implemented client-side routing and navigation flows to enhance user experience and application structure."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Marwadi University",
+      "area": "Computer Science",
+      "studyType": "B Tech",
+      "startDate": "2017",
+      "endDate": "2021"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Learning Management System",
+      "description": "Integrated NextJS app into Flutter, using webview. Created custom js bridge to facilitate data transfer between Nextjs and Flutter. Lead the team of 6 people, including 3 Frontend, 2 Backend and a QA. Tech Stack Used: HTML, CSS, JavaScript, NextJS, Flutter, Express. ",
+      "url": "#"
+    }
+  ],
+  "certifications": []
+}
